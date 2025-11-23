@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "49hvI0ceG0Q=",
+  "success": true,
+  "projectFilePath": "C:\\temp\\EventGridWithSignalR\\EventGridWithSignalR\\EventGridWithSignalR.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\R813202\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://pkgs.dev.azure.com/HealthGridDevOps/HealthGridEngineering/_packaging/FMHPackages/nuget/v3/index.json."
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://pkgs.dev.azure.com/HealthGridDevOps/HealthGridEngineering/_packaging/Allscripts.Fmh.MPE.Infrastructure/nuget/v3/index.json."
+    }
+  ]
+}

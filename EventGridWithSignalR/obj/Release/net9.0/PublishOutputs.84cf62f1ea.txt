@@ -1,0 +1,10 @@
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\EventGridWithSignalR.exe
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\appsettings.Development.json
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\appsettings.json
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\package-lock.json
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\package.json
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\EventGridWithSignalR.dll
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\EventGridWithSignalR.deps.json
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\EventGridWithSignalR.runtimeconfig.json
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\EventGridWithSignalR.pdb
+C:\temp\EventGridWithSignalR\EventGridWithSignalR\bin\Release\net9.0\publish\Newtonsoft.Json.dll
